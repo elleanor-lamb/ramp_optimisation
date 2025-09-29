@@ -1,0 +1,3 @@
+[submodule "MuColAccelerationParameters"]
+	path = MuColAccelerationParameters
+	url = https://gitlab.cern.ch/muon-collider-bd/MuColAccelerationParameters.git
